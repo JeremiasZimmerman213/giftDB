@@ -1,4 +1,4 @@
-# Guru4 Copy
+# Gift DB
 
 A simple client-server application written in C with a CSV-based database backend. This project demonstrates socket programming, network communication, and basic database operations.
 
